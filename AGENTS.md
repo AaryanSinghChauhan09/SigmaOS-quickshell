@@ -5,7 +5,9 @@ Machine-readable rules for AI agents working in this repository.
 ## Build & Test
 
 ```sh
-cmake -S . -B build\ncmake --build build\nctest --test-dir build
+cmake -S . -B build
+cmake --build build
+ctest --test-dir build
 ```
 
 ## Rules
