@@ -1,6 +1,6 @@
 ---
 name: sigmaos-quickshell-maintenance
-description: Maintain SigmaOS-quickshell (sigmaos): Maintain SigmaOS-quickshell implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-quickshell (sigmaos): Maintain SigmaOS-quickshell implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-quickshell Maintenance & Parity Skill
