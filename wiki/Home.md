@@ -1,6 +1,6 @@
 # SigmaOS-quickshell
 
-SigmaOS -quickshell component.
+> Forked from SigmaOS/quickshell (MIT). See `SIGMAOS_FORK.md`.
 
 ## Overview
 
