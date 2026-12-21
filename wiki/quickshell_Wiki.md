@@ -1,6 +1,6 @@
 # SigmaOS-quickshell Component Wiki
 
-SigmaOS SigmaOS-quickshell component
+Quick shell command runner
 
 ## Overview
 
