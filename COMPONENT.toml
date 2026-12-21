@@ -1,6 +1,6 @@
 [component]
 name = "quickshell"
-description = "> Forked from SigmaOS/quickshell (MIT). See `SIGMAOS_FORK.md`"
+description = "Quick shell command runner"
 id = "sigmaos-quickshell"
 kind = "component"
 license = "GPL-3.0-or-later"
