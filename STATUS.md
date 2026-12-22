@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Quickshell aesthetic bar for SigmaOS persona with system monitoring, application launcher, and workspace management
+- **Description:** Quick shell command runner
 - **Working State:** **Implemented (Tests Missing/Unverified)**
 - **Component Metadata:** Name `quickshell` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
