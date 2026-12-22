@@ -1,6 +1,6 @@
 # SigmaOS-quickshell — Status, Connections & AI Agent Development Rules
 
-> **Last Inspected:** 2026-12-08 | **Component ID:** `sigmaos-quickshell` | **License:** `GPL-3.0-or-later`
+> **Last Inspected:** 2026-12-08 | **Component ID:** `sigmaos-quickshell` | **License:** `LGPL-3.0-only`
 
 ## 1. Current Working Status
 
@@ -34,7 +34,7 @@
 - **Verification Gate:** Before marking any change done:
   - Run `bash -n` on every shell script and enforce `set -euo pipefail`.
 - **Testing Standard (AAA + FIRST):** Write Fast, Isolated, Repeatable, Self-Validating, Timely tests using Arrange-Act-Assert, including deterministic failure-path tests.
-- **Security & Git Hygiene:** Single `main` branch (feature branches only for tested work, merged after tests pass). Never commit secrets/keys/tokens; use env vars or SigmaOS secret manager. Maintain `GPL-3.0-or-later` licensing and SOLID/DRY/KISS/YAGNI principles.
+- **Security & Git Hygiene:** Single `main` branch (feature branches only for tested work, merged after tests pass). Never commit secrets/keys/tokens; use env vars or SigmaOS secret manager. Maintain `LGPL-3.0-only` licensing and SOLID/DRY/KISS/YAGNI principles.
 - **Registry Sync:** Keep `COMPONENT.toml` truthful and run `make verify` in `SigmaOS` when changing `[contract]` `provides` or `depends_on`.
 
 ### 3.2 Domain-Specific Rules (Desktop, Wayland Compositor, UI, Audio & Accessibility)
