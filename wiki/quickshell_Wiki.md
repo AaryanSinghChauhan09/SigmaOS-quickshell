@@ -6,7 +6,7 @@ Quick shell command runner
 
 SigmaOS-quickshell is a SigmaOS component. **Kind:** component · **Category:** sigmaos
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-quickshell`
 
 **Depends on:** (none)
 
