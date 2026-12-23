@@ -1,5 +1,5 @@
 [component]
-name = "quickshell"
+name = "SigmaOS-quickshell"
 description = "Quick shell command runner"
 id = "sigmaos-quickshell"
 kind = "component"
