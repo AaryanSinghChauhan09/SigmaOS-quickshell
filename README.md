@@ -5,6 +5,7 @@
 - **Language:** Shell · **Maturity:** implemented
 - **Implementation:** No source files detected yet (meta/docs scaffold)
 - **Tests:** none detected
+- **Provides:** `sigmaos-quickshell`
 
 ## What's next
 
