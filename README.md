@@ -2,7 +2,7 @@
 
 - **Description:** Quick shell command runner
 - **Kind:** component
-- **Language:** Shell · **Maturity:** implemented
+- **Language:** Shell · **Maturity:** Implemented
 - **Implementation:** No source files detected yet (meta/docs scaffold)
 - **Tests:** none detected
 - **Provides:** `sigmaos-quickshell`
